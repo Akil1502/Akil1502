@@ -16,12 +16,13 @@ and APIs to the web front end, and lately with Claude-powered AI built in.
 I also make small skills for AI coding agents such as Claude Code. They are paid ($5 each) and sold on
 [Agensi](https://www.agensi.io/creators/akil-prabhu):
 
+- **[Company Approval Chain](https://www.agensi.io/skills/company-approval-chain)** — Sends an AI agent's answer through five reviewers, from Senior Developer to MD, before it reaches you.
 - **[Mismatched Totals Finder](https://www.agensi.io/skills/mismatched-totals-finder)** — Works out why a dashboard, a report and an export show different totals.
 - **[India-Ready App Checker](https://www.agensi.io/skills/india-ready-app-checker)** — Finds the correct Indian phone numbers, GSTINs, PIN codes and names that an app refuses.
 - **[Invoice and Report Print Checker](https://www.agensi.io/skills/invoice-and-report-print-checker)** — Finds columns, rows and totals that never reach the paper.
 - **[Data Growth Speed Tester](https://www.agensi.io/skills/data-growth-speed-tester)** — Shows which pages will get slow as the data grows.
 
-[See all ten skills](https://www.agensi.io/creators/akil-prabhu)
+[See all my skills](https://www.agensi.io/creators/akil-prabhu)
 
 ## Skills
 
